@@ -4,7 +4,7 @@
 - repository
 - conflict: xung đột
 - local: những thứ nằm trên máy tính
-- remove: những thứ không nằm trên máy của chúng ta
+- remote: những thứ không nằm trên máy của chúng ta
 
 #commad
 
@@ -25,3 +25,4 @@
 - git branch -d {branch name} (xóa 1 branch)
   lưu ý: khi xóa nhớ lưu bằng lệnh commit và xem lại bằng lệnh git log xem đã lưu chưa.
 - git push {link github} {branch name} (dùng để đẩy lên repo trên github)
+- git remote {name} {link} (đặt tên cho link = name)
